@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nivag-ai.github.io/sitemap.xml
+Sitemap: https://shishverse-ai.github.io/sitemap.xml
