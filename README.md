@@ -1,22 +1,27 @@
-# SHISHVERSE-AI.github.io
-Official website and digital presence of SHISHVERSE AI Technologies.
-google-site-verification: google1303021215230331.html
+# SHISHVERSE AI Technologies — modular company website
 
+This is a static, multi-page website intended for GitHub Pages (`main` branch, repository root `/`).
 
-SHISHVERSE AI Technologies — Official Website
-Official static website for SHISHVERSE AI Technologies, published with GitHub Pages.
-Live site: https://shishverse-ai.github.io/
-Project structure
-`index.html` — responsive public homepage and organisation metadata
-`styles.css` — visual system, responsive layout and accessibility states
-`script.js` — mobile navigation and dynamic copyright year
-`privacy.html` — website privacy notice
-`404.html` — branded not-found page
-`favicon.svg` — site icon
-`robots.txt` and `sitemap.xml` — crawler guidance
-Publishing
-GitHub Pages is configured to deploy from the `main` branch, root folder (`/`). Changes pushed to `main` are automatically published by GitHub Pages.
-Content and status
-The homepage describes current areas of focus. It does not state that every focus area is an available product or production service. Product availability, delivery scope and engagement terms must be confirmed separately before being advertised.
-Privacy
-The site is static and currently contains no contact form, user account system, file upload or third-party analytics integration. See Privacy.
+## Structure
+
+- `index.html` — homepage
+- `services.html` — service catalogue (no public prices)
+- `solutions.html` — problem-led business solutions
+- `portfolio.html` — portfolio index and project status
+- `projects/` — individual project overview pages
+- `technology.html`, `about.html`, `contact.html` — company pages
+- `styles.css`, `script.js` — shared design system and navigation
+- `privacy.html`, `404.html`, `favicon.svg`, `robots.txt`, `sitemap.xml`
+- `google1303021215230331.html` — existing Google Search Console verification file; preserve its name and content
+
+## Project-status honesty
+
+Project pages identify initiatives as `In Development`, `MVP Planning`, or `Research`. No page claims that all capabilities are live or commercially available. Any service engagement, delivery scope and staffing capacity must be agreed before a client commitment is made.
+
+## Contact and privacy
+
+The site does not currently use a contact form or collect project enquiry data. The Contact page directs visitors to the public SHISHVERSE GitHub organization until official company contact channels are ready. Update the privacy notice when contact forms, analytics, accounts or other data collection are introduced.
+
+## Deployment
+
+Copy the contents of this `site/` directory into the root of the repository while preserving the `projects/` directory. Commit and push the changed files together. Do not upload the package as a ZIP to the website repository.

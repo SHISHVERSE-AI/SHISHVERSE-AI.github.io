@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://shishverse-ai.github.io/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
+  <url><loc>https://shishverse-ai.github.io/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://shishverse-ai.github.io/services.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://shishverse-ai.github.io/solutions.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://shishverse-ai.github.io/portfolio.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://shishverse-ai.github.io/technology.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://shishverse-ai.github.io/about.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://shishverse-ai.github.io/contact.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://shishverse-ai.github.io/privacy.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://shishverse-ai.github.io/projects/ai-research-data-studio.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://shishverse-ai.github.io/projects/ai-business-automation.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://shishverse-ai.github.io/projects/study-engine.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://shishverse-ai.github.io/projects/exampulse-ai.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://shishverse-ai.github.io/projects/physical-intelligence.html</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>

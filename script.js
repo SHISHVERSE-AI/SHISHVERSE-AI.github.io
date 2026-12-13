@@ -1,4 +1,3 @@
-
 "use strict";
 
 (() => {
@@ -13,38 +12,24 @@
     };
 
     menuButton.addEventListener("click", () => {
-      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-
-      menuButton.setAttribute("aria-expanded", String(!isOpen));
-      menuButton.setAttribute(
-        "aria-label",
-        isOpen ? "Open navigation" : "Close navigation"
-      );
-
-      navigation.classList.toggle("is-open", !isOpen);
+      const open = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!open));
+      menuButton.setAttribute("aria-label", open ? "Open navigation" : "Close navigation");
+      navigation.classList.toggle("is-open", !open);
     });
 
-    navigation.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", closeMenu);
-    });
-
+    navigation.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
         closeMenu();
         menuButton.focus();
       }
     });
-
     window.addEventListener("resize", () => {
-      if (window.matchMedia("(min-width: 681px)").matches) {
-        closeMenu();
-      }
+      if (window.matchMedia("(min-width: 721px)").matches) closeMenu();
     });
   }
 
   const year = document.querySelector("#year");
-
-  if (year) {
-    year.textContent = String(new Date().getFullYear());
-  }
+  if (year) year.textContent = String(new Date().getFullYear());
 })();
