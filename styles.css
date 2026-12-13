@@ -49,3 +49,38 @@
  .home-service-grid .service-card,.home-project-grid .project-card { padding:18px; }
 }
 .capability-stats small { font-size:9px; color:var(--muted); text-align:center; }
+
+/* SHISHVERSE project enquiry form */
+.contact-intro { min-width: 0; }
+.contact-lede { max-width: 620px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.contact-lede strong { color: #d9efff; }
+.direct-email { margin-top: 22px; color: var(--muted); font-size: 12px; }
+.direct-email a { color: var(--cyan); text-decoration: underline; text-underline-offset: 3px; }
+.contact-form-card { min-width: 0; padding: 24px; border: 1px solid rgba(75,161,244,.28); border-radius: 10px; background: linear-gradient(145deg,rgba(13,28,47,.98),rgba(7,13,22,.98)); box-shadow: 0 16px 50px rgba(0,0,0,.18); }
+.form-heading { margin-bottom: 20px; }
+.form-heading h2 { margin: 7px 0 5px; font-size: 25px; letter-spacing: -.035em; }
+.form-heading > p:last-child { margin: 0; color: var(--muted); font-size: 11px; }
+.form-heading > p:last-child span { color: #7adfff; }
+.enquiry-form { display: grid; gap: 15px; }
+.form-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 13px; }
+.form-field { display: grid; gap: 7px; min-width: 0; }
+.form-field label { color: #d8e7f7; font-size: 11px; font-weight: 650; }
+.form-field input,.form-field select,.form-field textarea { width: 100%; min-width: 0; border: 1px solid rgba(135,173,215,.25); border-radius: 5px; background: #060d17; color: #edf5ff; padding: 11px 12px; font: inherit; font-size: 13px; line-height: 1.5; outline: none; }
+.form-field input,.form-field select { min-height: 44px; }
+.form-field textarea { min-height: 132px; resize: vertical; }
+.form-field input::placeholder,.form-field textarea::placeholder { color: #6f8299; }
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus { border-color: #41adff; box-shadow: 0 0 0 3px rgba(37,139,255,.12); }
+.form-field select option { background: #08111d; color: #edf5ff; }
+.field-hint { color: #879bb2; font-size: 10px; line-height: 1.6; }
+.form-consent { display: flex; align-items: flex-start; gap: 10px; color: #aabbd0; font-size: 10px; line-height: 1.65; }
+.form-consent input { flex: 0 0 auto; width: 16px; height: 16px; margin: 2px 0 0; accent-color: #168cff; }
+.form-consent a { color: #8cddff; text-decoration: underline; text-underline-offset: 2px; }
+.form-submit { width: 100%; min-height: 48px; cursor: pointer; }
+.form-submit:disabled { opacity: .65; cursor: wait; transform: none; }
+.form-status { min-height: 0; margin: 0; color: #a9bfd7; font-size: 12px; line-height: 1.6; }
+.form-status:empty { display: none; }
+.form-status.is-success { padding: 12px 14px; border: 1px solid rgba(66,196,145,.35); border-radius: 6px; background: rgba(29,130,91,.12); color: #a6f0d0; }
+.form-status.is-error { padding: 12px 14px; border: 1px solid rgba(255,125,125,.35); border-radius: 6px; background: rgba(145,45,45,.12); color: #ffc0c0; }
+.form-disclaimer { margin: 0; color: #788da6; font-size: 9px; line-height: 1.6; }
+.form-honeypot { display: none !important; }
+@media(max-width:720px) { .contact-form-card { padding: 18px; } .form-grid { grid-template-columns: 1fr; } .form-heading h2 { font-size: 23px; } }
