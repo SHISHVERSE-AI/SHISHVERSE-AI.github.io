@@ -31,6 +31,10 @@ The website has no application backend or public user-account system.
 | index.html | Main homepage |
 | services.html | Service catalogue |
 | solutions.html | Business solutions |
+| ai-data-annotation-services.html | AI data labeling and annotation service guide |
+| llm-dataset-preparation.html | LLM dataset preparation service guide |
+| custom-software-development.html | Custom software development service guide |
+| ai-business-automation-services.html | AI business automation service guide |
 | portfolio.html | Project portfolio |
 | technology.html | Technology overview |
 | about.html | Company information |
