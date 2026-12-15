@@ -4,7 +4,7 @@
     <div class="contact-intro">
       <p class="kicker">PROJECT DISCUSSION</p>
       <h2 class="section-title">Tell us what you want to make possible.</h2>
-      <p class="contact-lede">Share the essentials of your requirement. The details you submit will be sent to <strong>shishverse.info@gmail.com</strong>, so our team can review the enquiry and reply to you by email.</p>
+      <p class="contact-lede">Share the essentials of your requirement. The details you submit are processed by Web3Forms and delivered to the enquiry inbox configured for this form, so our team can review the enquiry and reply to you by email.</p>
       <div class="principle-list" style="margin-top:22px">
         <article><span class="n">01</span><div><h3>Your contact details</h3><p>So we know who is reaching out and where to reply.</p></div></article>
         <article><span class="n">02</span><div><h3>Service or solution</h3><p>Choose the area that best matches your requirement.</p></div></article>
@@ -22,8 +22,9 @@
       </div>
       <form id="project-enquiry-form" class="enquiry-form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="d9ca5b8c-3415-483f-ad75-53e20a4ba925">
-        <input type="hidden" name="subject" value="New project enquiry - SHISHVERSE AI">
+        <input type="hidden" id="enquiry-subject" name="subject" value="New project enquiry - SHISHVERSE AI">
         <input type="hidden" name="from_name" value="SHISHVERSE AI Website">
+        <input type="hidden" id="enquiry-source-page" name="enquiry_source_page" value="/contact.html">
         <input type="checkbox" name="botcheck" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
 
         <div class="form-grid">
@@ -49,17 +50,18 @@
           <label for="enquiry-service">What do you need help with? *</label>
           <select id="enquiry-service" name="service_of_interest" required>
             <option value="" selected disabled>Select a service</option>
-            <option>AI data collection, labeling and annotation</option>
-            <option>Dataset cleaning, validation and JSON / JSONL delivery</option>
-            <option>LLM fine-tuning dataset preparation and model evaluation</option>
-            <option>AI research, evaluation and data quality</option>
-            <option>Website, mobile application or custom software</option>
-            <option>AI chatbot, AI integration or business automation</option>
-            <option>CRM, ERP or SaaS platform development</option>
-            <option>API, backend or system integration</option>
-            <option>Maintenance and engineering support</option>
-            <option>Research partnership or other enquiry</option>
+            <option value="ai_data_annotation">AI data collection, labeling and annotation</option>
+            <option value="dataset_cleaning_jsonl">Dataset cleaning, validation and JSON / JSONL delivery</option>
+            <option value="llm_dataset_preparation">LLM fine-tuning dataset preparation and model evaluation</option>
+            <option value="ai_research_evaluation">AI research, evaluation and data quality</option>
+            <option value="custom_software_development">Website, mobile application or custom software</option>
+            <option value="ai_business_automation">AI chatbot, AI integration or business automation</option>
+            <option value="crm_erp_saas">CRM, ERP or SaaS platform development</option>
+            <option value="api_backend_integration">API, backend or system integration</option>
+            <option value="engineering_support">Maintenance and engineering support</option>
+            <option value="research_other">Research partnership or other enquiry</option>
           </select>
+          <span id="enquiry-service-context" class="field-hint" hidden></span>
         </div>
 
         <div class="form-grid">
@@ -100,4 +102,4 @@
       </form>
     </div>
   </div>
-</section></main><footer class="site-footer"><div class="container footer-main"><a class="brand" href="/" aria-label="SHISHVERSE AI Technologies home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="4.1" fill="currentColor"/><ellipse cx="20" cy="20" rx="16" ry="7.5" transform="rotate(-33 20 20)" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="20" cy="20" rx="16" ry="7.5" transform="rotate(57 20 20)" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".65"/><circle cx="32.3" cy="12.2" r="2" fill="#73e6ff"/></svg></span><span class="brand-copy"><strong>SHISHVERSE<span> AI</span></strong><small>TECHNOLOGIES</small></span></a><p>People first. Technology with purpose. Building useful intelligence through data, software and responsible engineering.</p><div class="footer-links"><a href="/services.html">Services</a><a href="/portfolio.html">Portfolio</a><a href="/technology.html">Technology</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a><a href="https://github.com/SHISHVERSE-AI" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div class="container footer-bottom"><span>© <span id="year">2026</span> SHISHVERSE AI Technologies</span><span>BUILT AROUND PEOPLE AND POSSIBILITY</span><a href="#top">BACK TO TOP ↑</a></div></footer><script src="/script.js?v=20261214-enquiry-v1" defer></script></body></html>
+</section></main><footer class="site-footer"><div class="container footer-main"><a class="brand" href="/" aria-label="SHISHVERSE AI Technologies home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="4.1" fill="currentColor"/><ellipse cx="20" cy="20" rx="16" ry="7.5" transform="rotate(-33 20 20)" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="20" cy="20" rx="16" ry="7.5" transform="rotate(57 20 20)" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".65"/><circle cx="32.3" cy="12.2" r="2" fill="#73e6ff"/></svg></span><span class="brand-copy"><strong>SHISHVERSE<span> AI</span></strong><small>TECHNOLOGIES</small></span></a><p>People first. Technology with purpose. Building useful intelligence through data, software and responsible engineering.</p><div class="footer-links"><a href="/services.html">Services</a><a href="/portfolio.html">Portfolio</a><a href="/technology.html">Technology</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a><a href="https://github.com/SHISHVERSE-AI" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div class="container footer-bottom"><span>© <span id="year">2026</span> SHISHVERSE AI Technologies</span><span>BUILT AROUND PEOPLE AND POSSIBILITY</span><a href="#top">BACK TO TOP ↑</a></div></footer><script src="/script.js?v=20261215-leadflow-v1" defer></script></body></html>

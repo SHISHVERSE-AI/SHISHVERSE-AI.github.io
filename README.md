@@ -100,6 +100,18 @@ The form uses JavaScript Fetch API and FormData to submit enquiries without open
 - Preferred reply method
 - Project details
 - Consent to contact
+- Enquiry source page (internal SHISHVERSE page path)
+
+### Service-specific entry points
+
+The four specialist service pages pass a fixed `service` query value to `/contact.html`. The contact page preselects the matching service, sets a service-specific email subject and records the originating internal page path in `enquiry_source_page`. Unknown query values are ignored; visitors can change the service selection before submitting.
+
+Service query values:
+
+- `ai-data-annotation`
+- `llm-dataset-preparation`
+- `custom-software-development`
+- `ai-business-automation`
 
 ### Submission processing
 
@@ -109,14 +121,16 @@ The form uses JavaScript Fetch API and FormData to submit enquiries without open
 4. API response is checked.
 5. Successful responses produce a confirmation message.
 6. Failed responses produce an error message.
-7. The visitor's form is reset only after a successful API response.
+7. If no response arrives within 25 seconds, the browser stops waiting and preserves the entered data. The visitor is told that submission status is uncertain and given the direct email address.
+8. The visitor's form is reset only after a confirmed successful provider response.
 
 Email routing is configured through the Web3Forms account.
 
-Current enquiry recipient:
+Published direct contact address:
 
 `shishverse.info@gmail.com`
 
+The actual Web3Forms delivery recipient is configured against the Access Key in the Web3Forms account. Public HTML source does not prove which mailbox is configured for that key. The owner must verify the recipient in the provider account before relying on delivery.
 The Web3Forms Access Key is a frontend integration identifier. Never expose unrelated account credentials, private API tokens or service secrets in website source code.
 
 ### Email delivery verification
