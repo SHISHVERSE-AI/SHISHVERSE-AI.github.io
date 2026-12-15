@@ -1,0 +1,9 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  X-Permitted-Cross-Domain-Policies: none
+  Cross-Origin-Resource-Policy: same-origin
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; form-action 'self' https://api.web3forms.com; script-src 'self' https://web3forms.com https://hcaptcha.com https://*.hcaptcha.com 'sha256-/ThGsuBYdiB2JaCr1zk7+4vjec1CifWic45HWczOmJs=' 'sha256-2dkW4vEsGa7SuCTP9oWrOqjqM88timZNHR4cb6xK4Zw=' 'sha256-lg2j7xG6dU114WGGNiZrPrhR/I48VjArX7xC7zEP0PE=' 'sha256-ot57l1MDkT+4J4T/LvgRHhcrY2EJ4wq33mm+/9j5VTY=' 'sha256-2SovPcDCPHCs7ionyrjhoNxMNJgk/qkHUoY6kLOlzG4='; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; img-src 'self' data: https://hcaptcha.com https://*.hcaptcha.com; font-src 'self' data: https://hcaptcha.com https://*.hcaptcha.com; connect-src 'self' https://api.web3forms.com https://web3forms.com https://hcaptcha.com https://*.hcaptcha.com; frame-src https://hcaptcha.com https://*.hcaptcha.com; worker-src 'self' blob:; manifest-src 'self'

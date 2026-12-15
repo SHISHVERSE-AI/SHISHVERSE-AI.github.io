@@ -8,18 +8,18 @@
   <title>LLM Dataset Preparation | SHISHVERSE</title>
   <meta name="description" content="Prepare LLM datasets with cleaning, deduplication, schema validation and JSON / JSONL formatting for evaluation and downstream model workflows.">
   <meta name="robots" content="index,follow">
-  <link rel="canonical" href="https://shishverse-ai.github.io/llm-dataset-preparation.html">
+  <link rel="canonical" href="https://shishverse-ai-github-io.netlify.app/llm-dataset-preparation.html">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css?v=20261214-seo1">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SHISHVERSE AI Technologies">
   <meta property="og:title" content="LLM Dataset Preparation | SHISHVERSE">
   <meta property="og:description" content="Prepare LLM datasets with cleaning, deduplication, schema validation and JSON / JSONL formatting for evaluation and downstream model workflows.">
-  <meta property="og:url" content="https://shishverse-ai.github.io/llm-dataset-preparation.html">
+  <meta property="og:url" content="https://shishverse-ai-github-io.netlify.app/llm-dataset-preparation.html">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="LLM Dataset Preparation | SHISHVERSE">
   <meta name="twitter:description" content="Prepare LLM datasets with cleaning, deduplication, schema validation and JSON / JSONL formatting for evaluation and downstream model workflows.">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"url":"https://shishverse-ai.github.io/","name":"SHISHVERSE AI Technologies","@id":"https://shishverse-ai.github.io/#organization","@type":"Organization"},{"@id":"https://shishverse-ai.github.io/llm-dataset-preparation.html#service","@type":"Service","provider":{"@id":"https://shishverse-ai.github.io/#organization"},"url":"https://shishverse-ai.github.io/llm-dataset-preparation.html","name":"LLM dataset preparation","description":"Prepare LLM datasets with cleaning, deduplication, schema validation and JSON / JSONL formatting for evaluation and downstream model workflows.","mainEntityOfPage":"https://shishverse-ai.github.io/llm-dataset-preparation.html","serviceType":"LLM dataset preparation, JSONL formatting, data cleaning, deduplication and schema validation"},{"@type":"BreadcrumbList","itemListElement":[{"position":1,"name":"Home","item":"https://shishverse-ai.github.io/","@type":"ListItem"},{"position":2,"name":"Services","item":"https://shishverse-ai.github.io/services.html","@type":"ListItem"},{"position":3,"name":"LLM dataset preparation","item":"https://shishverse-ai.github.io/llm-dataset-preparation.html","@type":"ListItem"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"url":"https://shishverse-ai-github-io.netlify.app/","name":"SHISHVERSE AI Technologies","@id":"https://shishverse-ai-github-io.netlify.app/#organization","@type":"Organization"},{"@id":"https://shishverse-ai-github-io.netlify.app/llm-dataset-preparation.html#service","@type":"Service","provider":{"@id":"https://shishverse-ai-github-io.netlify.app/#organization"},"url":"https://shishverse-ai-github-io.netlify.app/llm-dataset-preparation.html","name":"LLM dataset preparation","description":"Prepare LLM datasets with cleaning, deduplication, schema validation and JSON / JSONL formatting for evaluation and downstream model workflows.","mainEntityOfPage":"https://shishverse-ai-github-io.netlify.app/llm-dataset-preparation.html","serviceType":"LLM dataset preparation, JSONL formatting, data cleaning, deduplication and schema validation"},{"@type":"BreadcrumbList","itemListElement":[{"position":1,"name":"Home","item":"https://shishverse-ai-github-io.netlify.app/","@type":"ListItem"},{"position":2,"name":"Services","item":"https://shishverse-ai-github-io.netlify.app/services.html","@type":"ListItem"},{"position":3,"name":"LLM dataset preparation","item":"https://shishverse-ai-github-io.netlify.app/llm-dataset-preparation.html","@type":"ListItem"}]}]}</script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -111,6 +111,47 @@
       <strong>Scope and delivery note:</strong> Service scope, data permissions, technical dependencies, delivery capacity, acceptance criteria and any third-party costs are reviewed before an engagement is confirmed. The public enquiry form is for initial discussion only; do not upload or submit confidential datasets, credentials or sensitive personal information.
     </div>
   </section>
+  <section class="container service-evidence" aria-labelledby="dataset-example-title">
+    <div class="service-category">
+      <p class="kicker">ILLUSTRATIVE DATASET DELIVERABLE</p>
+      <h2 id="dataset-example-title">A JSONL record with an explicit schema.</h2>
+      <p class="evidence-intro">The example shows one synthetic record. A real engagement would first agree the schema, validation rules, source permissions, exclusions and split strategy.</p>
+      <div class="detail-grid">
+        <article class="detail-item">
+          <h3>Example JSONL line</h3>
+          <pre class="sample-output"><code>{"record_id":"demo-001","instruction":"Classify the support intent and sentiment.","input":"Mera order kal aana tha, lekin abhi tak nahi mila.","response":{"intent":"delivery_status","sentiment":"negative"},"metadata":{"language":"hi-Latn","split":"evaluation"}}</code></pre>
+        </article>
+        <article class="detail-item">
+          <h3>Validation checks</h3>
+          <ul class="sample-checks">
+            <li>Each line parses as one JSON object.</li>
+            <li>Required keys and value types are present.</li>
+            <li>Language and label values follow the schema.</li>
+            <li>Duplicate and malformed records are reported.</li>
+          </ul>
+        </article>
+        <article class="detail-item">
+          <h3>Transformation notes</h3>
+          <ul class="sample-checks">
+            <li>Normalization rules are documented.</li>
+            <li>Removed or merged records are traceable.</li>
+            <li>Train/evaluation split rules are agreed.</li>
+            <li>Known limitations are disclosed.</li>
+          </ul>
+        </article>
+        <article class="detail-item">
+          <h3>Handover package</h3>
+          <ul class="sample-checks">
+            <li>Prepared JSONL file.</li>
+            <li>Schema definition.</li>
+            <li>Validation and exception report.</li>
+            <li>Transformation and handover notes.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="evidence-disclaimer">Synthetic demonstration only. The example is not customer data and does not imply that SHISHVERSE has trained a model or delivered this dataset to a client.</p>
+    </div>
+  </section>
   <section class="container" style="padding-bottom:70px">
     <div class="cta-panel">
       <div>
@@ -123,6 +164,6 @@
   </section>
 </main>
 <footer class="site-footer"><div class="container footer-main"><a class="brand" href="/" aria-label="SHISHVERSE AI Technologies home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="4.1" fill="currentColor"/><ellipse cx="20" cy="20" rx="16" ry="7.5" transform="rotate(-33 20 20)" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="20" cy="20" rx="16" ry="7.5" transform="rotate(57 20 20)" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".65"/><circle cx="32.3" cy="12.2" r="2" fill="#73e6ff"/></svg></span><span class="brand-copy"><strong>SHISHVERSE<span> AI</span></strong><small>TECHNOLOGIES</small></span></a><p>People first. Technology with purpose. Building useful intelligence through data, software and responsible engineering.</p><div class="footer-links"><a href="/services.html">Services</a><a href="/portfolio.html">Portfolio</a><a href="/technology.html">Technology</a><a href="/about.html">About</a><a href="/contact.html?service=llm-dataset-preparation">Contact</a><a href="/privacy.html">Privacy</a><a href="https://github.com/SHISHVERSE-AI" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div class="container footer-bottom"><span>© <span id="year">2026</span> SHISHVERSE AI Technologies</span><span>BUILT AROUND PEOPLE AND POSSIBILITY</span><a href="#top">BACK TO TOP ↑</a></div></footer>
-<script src="/script.js?v=20261215-leadflow-v1" defer></script>
+<script src="/script.js?v=20261216-security-v4" defer></script>
 </body>
 </html>

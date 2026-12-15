@@ -2,7 +2,7 @@
 
 Official static website for SHISHVERSE AI Technologies.
 
-Website: https://shishverse-ai.github.io/
+Website: https://shishverse-ai-github-io.netlify.app/
 
 ## 1. Website Overview
 
@@ -22,7 +22,7 @@ It does not represent a claim that every listed capability is commercially launc
 - GitHub Pages
 - Web3Forms for project enquiry processing
 
-The website has no application backend or public user-account system.
+The website has no application backend or public user-account system. It uses Web3Forms for enquiries and hCaptcha for anti-spam verification.
 
 ## 3. Repository Structure
 
@@ -174,50 +174,29 @@ Web3Forms privacy reference:
 
 Do not introduce analytics, advertising trackers, cookies or other data collection without updating the Privacy Notice appropriately.
 
-## 7. GitHub Pages Deployment
+## 7. Production Hosting — Netlify
+
+Production URL:
+
+`https://shishverse-ai-github-io.netlify.app/`
 
 Repository:
 
 `SHISHVERSE-AI/SHISHVERSE-AI.github.io`
 
-Production branch:
+Production branch: `main`
 
-`main`
+The repository is connected to Netlify through Git integration. This is a plain static HTML, CSS and JavaScript site and requires no build step.
 
-Publishing directory:
+- Base directory: repository root
+- Build command: leave blank
+- Publish directory: `.`
+- Response security headers: configured in the root `_headers` file
+- Ensure the production site is public, not restricted to team members
 
-`/`
+Netlify's Free plan permits commercial projects, but has a 300-credit monthly hard limit. If the limit is exhausted, projects can be paused until the next billing cycle. Monitor usage in the Netlify dashboard. Do not enable paid auto-recharge for this zero-budget deployment.
 
-Website URL:
-
-`https://shishverse-ai.github.io/`
-
-Pages configuration currently uses branch-based publishing.
-
-### Deployment verification
-
-Check Pages build status:
-
-```powershell
-gh api repos/SHISHVERSE-AI/SHISHVERSE-AI.github.io/pages
-```
-
-Check latest build:
-
-```powershell
-gh api repos/SHISHVERSE-AI/SHISHVERSE-AI.github.io/pages/builds/latest
-```
-
-A build status of `built` indicates that GitHub Pages completed the build. Verify the live website separately.
-
-If Pages becomes stuck, an authorized manual build request can be made:
-
-```powershell
-gh api --method POST repos/SHISHVERSE-AI/SHISHVERSE-AI.github.io/pages/builds
-```
-
-Do not repeatedly submit deployment requests.
-
+Keep GitHub as the source-code repository. Git pushes to `main` trigger production deploys through Netlify. Do not disable the existing GitHub Pages site until the new Netlify production URL and all critical routes have been verified.
 ## 8. SEO
 
 The website includes:
@@ -231,7 +210,7 @@ The website includes:
 
 Sitemap:
 
-`https://shishverse-ai.github.io/sitemap.xml`
+`https://shishverse-ai-github-io.netlify.app/sitemap.xml`
 
 Whenever a new public HTML page is added:
 
@@ -321,3 +300,13 @@ Keep the public documentation factual, technically accurate and aligned with the
 SHISHVERSE AI Technologies
 
 People first. Technology with purpose.
+
+## 13. Security Hardening and Service Examples
+
+- The contact form requires Web3Forms hCaptcha verification. Enable hCaptcha as the preferred CAPTCHA for this form in the Web3Forms dashboard after the new Netlify deployment is live.
+- The form keeps the existing server-side provider spam checks; client-side validation prevents submission when the CAPTCHA response is absent.
+- The Netlify `_headers` file defines CSP, anti-framing, MIME-sniffing, referrer, permissions and HSTS response headers. These rules are effective on Netlify, not on GitHub Pages. JSON-LD inline script blocks are allow-listed by SHA-256 hashes generated from the final HTML.
+- The CSP allows only the current first-party site, Web3Forms submission script/API and hCaptcha origins needed by the form. It does not allow arbitrary inline JavaScript or eval. Re-test the page after future third-party integrations.
+- The four service pages include explicitly labelled synthetic examples. They are demonstrations of possible deliverable formats, not customer work, testimonials, certified results or performance claims.
+- Do not publish client datasets, credentials, private implementation details or customer results without authorization.
+- A successful CAPTCHA and provider response do not replace mailbox delivery monitoring or operational review. Netlify Free has a 300-credit monthly hard limit; monitor usage and keep auto-recharge disabled.

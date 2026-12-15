@@ -84,3 +84,16 @@
 .form-disclaimer { margin: 0; color: #788da6; font-size: 9px; line-height: 1.6; }
 .form-honeypot { display: none !important; }
 @media(max-width:720px) { .contact-form-card { padding: 18px; } .form-grid { grid-template-columns: 1fr; } .form-heading h2 { font-size: 23px; } }
+
+/* SHISHVERSE SECURITY AND SERVICE EVIDENCE */
+.captcha-field{display:grid;gap:8px;padding:14px;border:1px solid rgba(135,173,215,.2);border-radius:6px;background:#08111d}
+.captcha-label{margin:0;color:#d8e7f7;font-size:11px;font-weight:650}
+.captcha-field .field-hint{display:block}
+.h-captcha{max-width:100%;min-height:76px}
+.service-evidence{padding-top:26px;padding-bottom:42px}
+.service-evidence .category-head{display:block}
+.evidence-intro{max-width:850px;color:var(--muted);font-size:13px;line-height:1.8}
+.sample-output{max-width:100%;margin:10px 0 12px;padding:13px;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid rgba(99,155,210,.22);border-radius:6px;background:#050b13;color:#c7e7ff;font:11px/1.65 Consolas,"Courier New",monospace}
+.sample-output code{font:inherit}
+.sample-checks{margin:8px 0 0;padding-left:18px;color:#a6b7ca;font-size:11px;line-height:1.9}
+.evidence-disclaimer{margin:18px 0 0;padding:12px 15px;border-left:2px solid var(--cyan);background:#08111d;color:#91a8c2;font-size:11px;line-height:1.7}

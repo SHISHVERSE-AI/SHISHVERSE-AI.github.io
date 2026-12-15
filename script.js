@@ -44,6 +44,11 @@
     const sourcePageField = enquiryForm.querySelector("#enquiry-source-page");
     const serviceContext = document.querySelector("#enquiry-service-context");
     const defaultLabel = submitLabel ? submitLabel.textContent : "Send project enquiry";
+    const resetCaptcha = () => {
+      if (window.hcaptcha && typeof window.hcaptcha.reset === "function") {
+        try { window.hcaptcha.reset(); } catch (_) { /* Keep form recovery non-fatal. */ }
+      }
+    };
 
     const servicePresets = {
       "ai-data-annotation": {
@@ -120,6 +125,16 @@
       event.preventDefault();
       if (requestInFlight || !enquiryForm.reportValidity()) return;
 
+      const captchaField = enquiryForm.querySelector('textarea[name="h-captcha-response"]');
+      if (!captchaField || !captchaField.value.trim()) {
+        if (status) {
+          status.className = "form-status is-error";
+          status.textContent = captchaField
+            ? "Complete the anti-spam verification before submitting your enquiry."
+            : "The anti-spam verification has not loaded. Refresh this page or email shishverse.info@gmail.com.";
+        }
+        return;
+      }
       requestInFlight = true;
       const formData = new FormData(enquiryForm);
       const selectedService = serviceSelect ? serviceSelect.value : "";
@@ -163,6 +178,7 @@
         }
 
         enquiryForm.reset();
+        resetCaptcha();
         if (serviceSelect && selectedService) serviceSelect.value = selectedService;
         if (sourcePageField) sourcePageField.value = sourcePage;
         updateSubject();
@@ -172,6 +188,7 @@
           status.textContent = "Your enquiry was accepted by the form service for processing. We will review it and reply by email. If you do not hear from us, check Spam or Promotions, or email shishverse.info@gmail.com.";
         }
       } catch (error) {
+        resetCaptcha();
         if (status) {
           status.className = "form-status is-error";
           if (error && error.name === "AbortError") {
